@@ -179,3 +179,145 @@ form {
     color: goldenrod;
 }
 
+
+/* ---------- Tablet ---------- */
+@media (max-width: 992px) {
+    .heading-h1 { font-size: 55px; }
+    .heading-p  { font-size: 32px; }
+
+    .banner { height: 450px; }
+
+    .index-places {
+        flex-wrap: wrap;
+    }
+
+    .feedback-card {
+        width: calc(50% - 20px);
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+
+    /* IMPORTANT: heading text ko flex se bahar nikalo */
+    h1, p, b {
+        display: block;
+        text-align: center;
+    }
+
+    /* navbar */
+    .navbar {
+        height: auto;
+        flex-direction: column;
+        padding: 10px 0;
+        gap: 8px;
+    }
+
+    .navigations {
+        margin-right: 0;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link { font-size: 16px; }
+    .AirplaneLogo { margin-left: 0; }
+
+    /* Take a tour button */
+    button {
+        margin: 5px auto;
+        width: auto;
+        padding: 0 20px;
+        height: 36px;
+    }
+
+    /* banner */
+    .banner {
+        height: auto;
+        min-height: 380px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    .heading-h1 {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .heading-p {
+        font-size: 20px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    /* section headings (Top Destinations Nowadays) */
+    .TopPlacesBg h1 {
+        font-size: 26px;
+        padding: 15px 10px 5px;
+    }
+
+    /* index places */
+    .index-places {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 10px 0 20px;
+    }
+
+    .index-place {
+        width: 90%;
+        height: auto;
+        padding-bottom: 15px;
+    }
+
+    .place-image {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    /* destination page */
+    .destinationpage-places {
+        margin: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .destinationpage-place {
+        float: none;
+        width: 90%;
+        height: auto;
+        margin-right: 0;
+        padding-bottom: 15px;
+    }
+
+    /* feedback page */
+    .feedback-card {
+        float: none;
+        width: 90%;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    /* booking form */
+    form {
+        margin-left: 0;
+        height: auto;
+        padding: 15px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+    }
+
+    /* footer */
+    .travelzone-footer {
+        justify-content: center;
+        text-align: center;
+        flex-wrap: wrap;
+    }
+}
