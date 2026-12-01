@@ -8,11 +8,11 @@ https://fardeenkhannaveed.github.io/TravelDestination/
 
 ## Pages
 
-- **Home** (`index.html`): landing page with navigation and featured content
-- **Destinations** (`Destinations.html`): travel destinations with images
-- **Booking Form** (`bookingForm.html`): form to book a trip
-- **FAQ** (`faq.html`): frequently asked questions
-- **Feedbacks** (`feedbacks.html`): customer feedback section
+- **Home** (`index.html`): landing page with navigation and featured content.
+- **Destinations** (`Destinations.html`): travel destinations with images.
+- **Booking Form** (`bookingForm.html`): form to book a trip.
+- **FAQ** (`faq.html`): frequently asked questions.
+- **Feedbacks** (`feedbacks.html`): customer feedback section.
 
 ## Technologies Used
 
