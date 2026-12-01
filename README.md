@@ -1,6 +1,6 @@
 # Travel Destination Website
 
-A multi-page travel destination website built with HTML and CSS as part of my web development assignment at Aptech.
+A multi-page travel destination website built with HTML and CSS as part of my web development assignment at Aptech
 
 ## Live Demo
 
