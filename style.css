@@ -321,3 +321,11 @@ form {
         flex-wrap: wrap;
     }
 }
+
+ .validation-msg {
+            min-height: 18px;
+            margin: 2px 0 0 0;
+            font-size: 13px;
+            line-height: 18px;
+        }
+
